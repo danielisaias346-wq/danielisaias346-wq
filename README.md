@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hola, soy Isaías Lemos 👋
 
-<!--
-**danielisaias346-wq/danielisaias346-wq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Analista de Sistemas** | Desarrollador Backend (Java & Spring Boot) | Automatización con IA (n8n) & Infraestructura de Redes
 
-Here are some ideas to get you started:
+Me enfoco en diseñar soluciones backend sólidas, automatizar flujos de trabajo con agentes de inteligencia artificial y trabajar sobre infraestructura tecnológica. Recientemente finalicé la **Tecnicatura en Análisis de Sistemas** y sigo ampliando mi stack combinando desarrollo moderno, automatización y sistemas core.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🚀 En qué estoy trabajando y aprendiendo ahora
+* **Backend:** Java, Spring Boot, Spring Security, JPA/Hibernate y bases de datos MySQL.
+* **Automatización e IA:** Orquestación de flujos y agentes AI con **n8n**.
+* **Redes e Infraestructura:** Fundamentos de redes, conectividad y cableado estructurado.
+* **Mainframe / Legacy:** Dando mis primeros pasos y aprendiendo **COBOL**.
+
+---
+
+### 🛠️ Stack & Herramientas
+* **Lenguajes:** Java, SQL, COBOL *(en aprendizaje)*, JavaScript
+* **Frameworks & Librerías:** Spring Boot, Spring Security, Hibernate/JPA, Maven
+* **Bases de datos:** MySQL
+* **Automatización & Dev Tools:** n8n, Git, GitHub, Docker *(en exploración)*, ngrok, Postman
+
+---
+
+### 📌 Proyectos destacados
+* **[TacticoPOS](https://github.com/<tu-usuario>/TacticoPOS):** Sistema de Punto de Venta (POS) full-stack con control de roles (`ADMIN`, `VENDEDOR`, `CAJERO`), facturación automatizada e integración con **VirtualPOS** (agente AI en n8n).
+* **NoEndware:** Proyecto de soluciones IT enfocado en redes, soporte técnico, automatizaciones con IA y desarrollo de software a medida.
+
+---
+
+### 📫 Contacto
+* **LinkedIn:** [tu-perfil](https://linkedin.com/in/<tu-perfil>)
+* **Email:** [tu-email@ejemplo.com](mailto:tu-email@ejemplo.com)
+
