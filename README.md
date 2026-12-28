@@ -23,12 +23,12 @@ Me enfoco en diseñar soluciones backend sólidas, automatizar flujos de trabajo
 ---
 
 ### 📌 Proyectos destacados
-* **[TacticoPOS](https://github.com/<tu-usuario>/TacticoPOS):** Sistema de Punto de Venta (POS) full-stack con control de roles (`ADMIN`, `VENDEDOR`, `CAJERO`), facturación automatizada e integración con **VirtualPOS** (agente AI en n8n).
-* **NoEndware:** Proyecto de soluciones IT enfocado en redes, soporte técnico, automatizaciones con IA y desarrollo de software a medida.
+* **[TacticoPOS](https://github.com/danielisaias346-wq/POSWeb):** Sistema de Punto de Venta (POS) full-stack con control de roles (`ADMIN`, `VENDEDOR`, `CAJERO`), facturación automatizada e integración con **VirtualPOS** (agente AI en n8n).
+* **NoEndware:** (https://noendware.base44.app) Proyecto de soluciones IT enfocado en redes, soporte técnico, automatizaciones con IA y desarrollo de software a medida.
 
 ---
 
 ### 📫 Contacto
-* **LinkedIn:** [tu-perfil](https://linkedin.com/in/<tu-perfil>)
-* **Email:** [tu-email@ejemplo.com](mailto:tu-email@ejemplo.com)
+* **LinkedIn:** (http://linkedin.com/in/isa%C3%ADas-daniel-lemos-48437b29a)
+* **Email:** (danielisaias346@gmail.com)
 
